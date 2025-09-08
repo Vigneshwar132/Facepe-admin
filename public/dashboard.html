@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FacePe Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Merchant Management</h2>
+  <button onclick="showAddMerchantForm()">Add Merchant</button>
+
+  <div id="add-merchant-form" style="display:none;">
+    <input type="text" id="merchant-name" placeholder="Merchant Name">
+    <div style="display:flex; gap:5px;">
+      <select id="country-code">
+        <option value="+91">🇮🇳 +91</option>
+        <option value="+1">🇺🇸 +1</option>
+        <option value="+44">🇬🇧 +44</option>
+        <option value="+61">🇦🇺 +61</option>
+        <option value="+971">🇦🇪 +971</option>
+      </select>
+      <input type="text" id="merchant-phone" placeholder="Phone Number">
+    </div>
+    <input type="email" id="merchant-email" placeholder="Email Address">
+    <input type="file" id="pancard">
+    <input type="file" id="aadhaar">
+    <input type="text" id="country" placeholder="Country">
+    <input type="text" id="state" placeholder="State">
+    <input type="text" id="district" placeholder="District">
+    <input type="text" id="area" placeholder="Area">
+    <input type="text" id="pincode" placeholder="Pincode">
+    <input type="number" id="terminals" placeholder="Number of Terminals">
+    <button id="submit-merchant">Add Merchant</button>
+    <p id="status"></p>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  text-align: center;
+  padding: 40px;
+}
+
+.login-box {
+  background: white;
+  padding: 20px;
+  max-width: 320px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0px 2px 5px rgba(0,0,0,0.2);
+}
+
+input {
+  display: block;
+  margin: 10px auto;
+  padding: 8px;
+  width: 90%;
+}
+
+button {
+  padding: 10px 15px;
+  background: #007bff;
+  border: none;
+  color: white;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* Captcha Section */
+.captcha-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 10px auto;
+  gap: 10px;
+}
+
+#captchaDisplay {
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 3px;
+  background: #eaeaea;
+  padding: 5px 10px;
+  border-radius: 5px;
+  min-width: 80px;
+  text-align: center;
+}
+
+#refreshCaptcha {
+  background: #28a745;
+  width: auto;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+#refreshCaptcha:hover {
+  background: #218838;
+}
+
+.iti {
+  display: flex;
+  align-items: center;
+}
+
+.iti__flag-container {
+  height: 38px; 
+}
+
+.iti__selected-flag {
+  height: 38px !important;
+  padding: 4px 6px !important;
+}
+
+.iti input[type="tel"] {
+  height: 38px;
+}

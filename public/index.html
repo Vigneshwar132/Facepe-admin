@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FacePe Admin Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to FacePe Admin</h1>
+
+  <div class="login-box">
+    <input type="text" id="loginId" placeholder="Login ID">
+    <input type="password" id="password" placeholder="Password">
+
+    <div class="captcha-section">
+      <span id="captchaDisplay"></span>
+      <button id="refreshCaptcha" title="Refresh Captcha">🔄</button>
+    </div>
+
+    <input type="text" id="captchaInput" placeholder="Enter Captcha">
+
+    <button id="loginBtn">Login</button>
+    <p id="errorMessage" style="color:red;"></p>
+  </div>
+
+  <!-- Firebase SDKs -->
+  <script type="module" src="app.js"></script>
+</body>
+</html>
